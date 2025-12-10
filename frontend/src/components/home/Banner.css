@@ -1,0 +1,51 @@
+.banner {
+  margin: 1rem auto;
+  width: 100%;
+  max-width: 1200px;
+  min-height: 300px;
+  border: 2px solid #2d5016;
+  padding: 2rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  background-color: #ffffff;
+}
+
+.banner__logo {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.banner__logo p {
+  margin: 0;
+  font-size: 1rem;
+  color: #2d5016;
+  font-weight: 600;
+}
+
+.banner__logo h1 {
+  margin: 0.5rem 0 0;
+  font-size: 2.5rem;
+  color: #2d5016;
+  font-weight: 700;
+}
+
+.banner__slider {
+  position: relative;
+  min-height: 240px;
+  border: 2px solid #2d5016;
+  background-color: #f0f0f0;
+}
+
+.banner__slide {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+}
+
+.banner__slide.is-active {
+  opacity: 1;
+}

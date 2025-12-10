@@ -1,0 +1,74 @@
+.order-form {
+  margin: 0 auto 2rem;
+  width: 100%;
+  max-width: 900px;
+  border: 2px solid #2d5016;
+  padding: 1.5rem;
+  background: #ffffff;
+}
+
+.order-form__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.order-form__header h3 {
+  margin: 0;
+  font-size: 1.25rem;
+  color: #2d5016;
+  font-weight: 700;
+}
+
+.order-form__hint {
+  margin: 0.5rem 0 1.25rem;
+  color: #2d5016;
+}
+
+.order-form__grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.order-form__grid label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  color: #2d5016;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.order-form__grid input,
+.order-form__grid textarea {
+  border-radius: 4px;
+  border: 2px solid #2d5016;
+  padding: 0.75rem;
+  font-size: 1rem;
+  font-family: inherit;
+}
+
+.order-form__grid textarea {
+  resize: vertical;
+}
+
+.order-form__full {
+  grid-column: 1 / -1;
+}
+
+.order-form__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+}
+
+.order-form__status {
+  font-weight: 600;
+  color: #2d5016;
+}
+
+.order-form__status.error {
+  color: #d32f2f;
+}

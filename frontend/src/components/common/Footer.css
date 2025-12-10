@@ -1,0 +1,14 @@
+.footer {
+  margin-top: 2rem;
+  padding: 2rem 1rem;
+  background: #1f3610;
+  color: #ffffff;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.footer small {
+  color: #ffffff;
+}
